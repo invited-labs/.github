@@ -80,11 +80,12 @@ For developers: the hosted MCP server is `https://invited.you/mcp`, and `npx @in
 
 <table>
   <tr>
-    <td align="center" width="20%"><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/chatgpt-dark.png"><img src="assets/logos/chatgpt.png" width="40" height="40" alt=""></picture><br><b>ChatGPT</b></a><br><sub>Plugin directory</sub></td>
-    <td align="center" width="20%"><a href="https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ"><img src="assets/logos/claude.png" width="40" height="40" alt=""><br><b>Claude</b></a><br><sub>Connector directory</sub></td>
-    <td align="center" width="20%"><a href="https://geminicli.com/extensions/?name=invited-labsinvited-mcp"><img src="assets/logos/geminicli.png" width="40" height="40" alt=""><br><b>Gemini CLI</b></a><br><sub>Extensions gallery</sub></td>
-    <td align="center" width="20%"><a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited"><img src="assets/logos/mcp.png" width="40" height="40" alt=""><br><b>MCP Registry</b></a><br><sub>you.invited/invited</sub></td>
-    <td align="center" width="20%"><a href="https://glama.ai/mcp/connectors/you.invited/invited"><img src="assets/logos/glama.png" width="40" height="40" alt=""><br><b>Glama</b></a><br><sub>Directory</sub></td>
+    <td align="center" width="16%"><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/chatgpt-dark.png"><img src="assets/logos/chatgpt.png" width="40" height="40" alt=""></picture><br><b>ChatGPT</b></a><br><sub>Plugin directory</sub></td>
+    <td align="center" width="16%"><a href="https://claude.ai/plugins/id/plugin_01NXviYHQCNpJJj3GAtAvpkJ"><img src="assets/logos/claude.png" width="40" height="40" alt=""><br><b>Claude</b></a><br><sub>Connector directory</sub></td>
+    <td align="center" width="16%"><a href="https://geminicli.com/extensions/?name=invited-labsinvited-mcp"><img src="assets/logos/geminicli.png" width="40" height="40" alt=""><br><b>Gemini CLI</b></a><br><sub>Extensions gallery</sub></td>
+    <td align="center" width="16%"><a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=you.invited/invited"><img src="assets/logos/mcp.png" width="40" height="40" alt=""><br><b>MCP Registry</b></a><br><sub>you.invited/invited</sub></td>
+    <td align="center" width="16%"><a href="https://github.com/mcp/you.invited/invited"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-dark.png"><img src="assets/logos/github.png" width="40" height="40" alt=""></picture><br><b>GitHub MCP Registry</b></a><br><sub>Registry</sub></td>
+    <td align="center" width="16%"><a href="https://glama.ai/mcp/connectors/you.invited/invited"><img src="assets/logos/glama.png" width="40" height="40" alt=""><br><b>Glama</b></a><br><sub>Directory</sub></td>
   </tr>
 </table>
 
